@@ -1,0 +1,10 @@
+{
+	"appId": "com.interstellar.civilization",
+	"appName": "星际文明建设",
+	"webDir": "www",
+	"server": {
+		"url": "https://xjwmjs.com",
+		"cleartext": false
+	},
+	"packageClassList": []
+}

@@ -1,0 +1,21 @@
+{
+  "name": "interstellar-mobile",
+  "version": "1.0.0",
+  "description": "星际文明建设 - 移动端 APP（Capacitor 壳，加载现有 Web 站点）",
+  "private": true,
+  "scripts": {
+    "add:android": "cap add android",
+    "add:ios": "cap add ios",
+    "sync": "cap sync",
+    "open:android": "cap open android",
+    "open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/ios": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
